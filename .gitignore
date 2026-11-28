@@ -1,0 +1,8 @@
+# الأسرار لا تغادر هذا الجهاز
+.env
+.env.*
+!.env.example
+
+# ملفات النظام
+.DS_Store
+Thumbs.db
